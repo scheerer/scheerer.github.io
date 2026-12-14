@@ -6,4 +6,4 @@ https://scheerer.github.io/.well-known/appspecific/com.tesla.3p.public-key.pem
 
 The private key is not in this repository.
 
-For the Tesla developer application, the allowed origin is `https://scheerer.github.io`. The desktop app's redirect URI stays `http://127.0.0.1:42813/callback`.
+For the Tesla developer application, the allowed origin is `https://scheerer.github.io`. The desktop app's redirect URI stays `http://localhost:42813/callback`.
